@@ -9,7 +9,7 @@ Estudante de Ciência da Computação na Uni-FACEF, em Franca (SP). Tenho intere
 
 ## Tecnologias
 
-JavaScript, Python, HTML, CSS, Git e GitHub
+JavaScript, HTML, CSS, Git e GitHub. Em estudo: Python.
 
 ## Contato
 
